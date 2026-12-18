@@ -77,29 +77,31 @@ export function WorkList() {
                                     );
                                 }}
                             >
-                                <div className="flex items-center justify-between gap-6">
-                                    <div className="flex items-baseline gap-6 md:gap-10 min-w-0">
-                                        <span className="font-mono text-xs text-muted-foreground tabular-nums w-8 shrink-0">
+                                <div className="flex items-center gap-4 md:gap-6 lg:gap-8">
+                                    <div className="flex min-w-0 flex-1 items-baseline gap-5 md:gap-8">
+                                        <span className="w-8 shrink-0 font-mono text-xs tabular-nums text-muted-foreground">
                                             0{i + 1}
                                         </span>
-                                        <h3 className="font-display text-3xl md:text-6xl font-medium tracking-tight transition-transform duration-500 ease-out group-hover:translate-x-2 group-hover:text-accent">
+                                        <h3 className="min-w-0 font-display text-3xl font-medium tracking-tight transition-transform duration-500 ease-out group-hover:translate-x-2 group-hover:text-accent md:text-4xl lg:text-5xl xl:text-6xl">
                                             {p.title}
                                         </h3>
                                     </div>
-                                    <div className="hidden md:flex flex-1 items-center justify-end gap-10">
-                                        <span className="text-sm text-muted-foreground">
+
+                                    {/* Desktop / tablet meta — fixed columns so roles share one right edge */}
+                                    <div className="hidden shrink-0 items-center gap-5 md:flex lg:gap-8 xl:gap-10">
+                                        <span className="w-[11.5rem] text-right text-sm leading-snug text-muted-foreground lg:w-[14rem] xl:w-[16.5rem]">
                                             {p.role}
                                         </span>
-                                        <span className="text-sm text-muted-foreground tabular-nums w-44 text-right">
+                                        <span className="w-36 text-right text-sm tabular-nums text-muted-foreground lg:w-44">
                                             {p.year}
                                         </span>
                                         <ArrowUpRight
-                                            className="h-5 w-5 transition-all duration-500 ease-out group-hover:rotate-45 group-hover:text-accent"
+                                            className="h-5 w-5 shrink-0 transition-all duration-500 ease-out group-hover:rotate-45 group-hover:text-accent"
                                             strokeWidth={1.5}
                                         />
                                     </div>
                                 </div>
-                                <p className="md:hidden mt-3 ml-14 text-sm text-muted-foreground">
+                                <p className="mt-3 ml-14 text-sm text-muted-foreground md:hidden">
                                     {p.year} · {p.role}
                                 </p>
                             </Link>
